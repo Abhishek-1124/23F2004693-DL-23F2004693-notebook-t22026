@@ -25,7 +25,7 @@ Models Explored
 A Bidirectional LSTM model was trained from scratch to learn relationships between questions and answer options. It was used as a baseline before moving to pretrained transformer models.
 2. DeBERTa-v3
 The main approach uses DeBERTa-v3 fine-tuned for multiple-choice classification.
-Each question is paired with all five options, tokenized, passed through DeBERTa, and converted into five logits. Softmax converts these logits into probabilities.
+Each question is paired with all five options, tokenised, passed through DeBERTa, and converted into five logits. Softmax converts these logits into probabilities.
 Question + Options
       ↓
 Tokenizer
@@ -102,6 +102,6 @@ Future Improvements
 - Improve confidence calibration.
 - Experiment with stronger transformer models.
 - Use cross-validation for more reliable evaluation.
-- Optimize the model for faster inference.
+- Optimise the model for faster inference.
 Summary
 The project demonstrates an end-to-end deep-learning pipeline for MCQ solving. It starts with a custom BiLSTM baseline, explores transformer-based approaches such as DeBERTa and Qwen, evaluates predictions using MAP@3, combines models through ensembling, and finally provides an interactive Gradio interface for inference.
